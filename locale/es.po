@@ -446,10 +446,9 @@ msgctxt "help:galatea.cms.article,active:"
 msgid "Dissable to not show this content."
 msgstr "Desactivar para no mostrar el contenido del artículo."
 
-#, fuzzy
 msgctxt "help:galatea.cms.article,description:"
 msgid "You could write wiki or RST markups to create html content."
-msgstr "Puede escribir etiquetas wiki o RST para el formateo del texto."
+msgstr "Puede usar el marcado wiki o RST para crear contenido HTML."
 
 msgctxt "help:galatea.cms.article,metadescription:"
 msgid ""
@@ -467,10 +466,9 @@ msgctxt "help:galatea.cms.block,code:"
 msgid "Internal code."
 msgstr "Código interno."
 
-#, fuzzy
 msgctxt "help:galatea.cms.block,custom_code:"
 msgid "You could write wiki or RST markups to create html content."
-msgstr "Puede escribir etiquetas wiki o RST para el formateo del texto."
+msgstr "Puede usar el marcado wiki o RST para crear contenido HTML."
 
 msgctxt "help:galatea.cms.carousel,code:"
 msgid "Internal code. Use characters az09"
@@ -732,3 +730,191 @@ msgstr "Menú"
 msgctxt "view:galatea.cms.menu:"
 msgid "Menus"
 msgstr "Menús"
+
+msgctxt "field:galatea.cms.article,show_title:"
+msgid "Show Title"
+msgstr "Mostrar título"
+
+msgctxt "field:galatea.cms.block,attachment_resource:"
+msgid "Attachment Resource"
+msgstr "Recurso del adjunto"
+
+msgctxt "field:galatea.cms.block,cover_image1:"
+msgid "Cover Image 1"
+msgstr "Imagen de portada 1"
+
+msgctxt "field:galatea.cms.block,cover_image2:"
+msgid "Cover Image 2"
+msgstr "Imagen de portada 2"
+
+msgctxt "field:galatea.cms.block,cover_image3:"
+msgid "Cover Image 3"
+msgstr "Imagen de portada 3"
+
+msgctxt "field:galatea.cms.block,cover_image4:"
+msgid "Cover Image 4"
+msgstr "Imagen de portada 4"
+
+msgctxt "field:galatea.cms.block,cover_image5:"
+msgid "Cover Image 5"
+msgstr "Imagen de portada 5"
+
+msgctxt "field:galatea.cms.block,cover_image_align:"
+msgid "Cover Image Align"
+msgstr "Alineación de la imagen de portada"
+
+msgctxt "field:galatea.cms.block,css:"
+msgid "CSS"
+msgstr "CSS"
+
+msgctxt "field:galatea.cms.block,markup:"
+msgid "Markup"
+msgstr "Margen"
+
+msgctxt "field:galatea.cms.block,paragraph1:"
+msgid "Paragraph 1"
+msgstr "Párrafo 1"
+
+msgctxt "field:galatea.cms.block,paragraph2:"
+msgid "Paragraph 2"
+msgstr "Párrafo 2"
+
+msgctxt "field:galatea.cms.block,paragraph3:"
+msgid "Paragraph 3"
+msgstr "Párrafo 3"
+
+msgctxt "field:galatea.cms.block,paragraph4:"
+msgid "Paragraph 4"
+msgstr "Párrafo 4"
+
+msgctxt "field:galatea.cms.block,paragraph5:"
+msgid "Paragraph 5"
+msgstr "Párrafo 5"
+
+msgctxt "field:galatea.cms.block,show_title:"
+msgid "Show Title"
+msgstr "Mostrar título"
+
+msgctxt "field:galatea.cms.block,title:"
+msgid "Title"
+msgstr "Título"
+
+msgctxt "field:galatea.cms.block,title_headings:"
+msgid "Title Headings"
+msgstr "Encabezados del título"
+
+msgctxt "field:galatea.cms.block,total_cover_images:"
+msgid "Total Cover Images"
+msgstr "Total de imágenes de portada"
+
+msgctxt "field:galatea.cms.menu,description:"
+msgid "Description"
+msgstr "Descripción"
+
+msgctxt "field:galatea.cms.menu,hidden_lg:"
+msgid "Hidden LG"
+msgstr "Oculto en pantallas grandes (LG)"
+
+msgctxt "field:galatea.cms.menu,hidden_md:"
+msgid "Hidden MD"
+msgstr "Oculto en pantallas medianas (MD)"
+
+msgctxt "field:galatea.cms.menu,hidden_sm:"
+msgid "Hidden SM"
+msgstr "Oculto en pantallas pequeñas (SM)"
+
+msgctxt "field:galatea.cms.menu,hidden_xs:"
+msgid "Hidden XS"
+msgstr "Oculto en pantallas muy pequeñas (XS)"
+
+msgctxt "field:galatea.cms.menu,image:"
+msgid "Image"
+msgstr "Imagen"
+
+msgctxt "help:galatea.cms.block,css:"
+msgid "Seperated styles by a space"
+msgstr "Estilos separados por un espacio"
+
+msgctxt "help:galatea.cms.menu,hidden_lg:"
+msgid "Hidden Large devices"
+msgstr "Oculto en dispositivos grandes"
+
+msgctxt "help:galatea.cms.menu,hidden_md:"
+msgid "Hidden Medium devices"
+msgstr "Oculto en dispositivos medianos"
+
+msgctxt "help:galatea.cms.menu,hidden_sm:"
+msgid "Hidden Small devices"
+msgstr "Oculto en dispositivos pequeños"
+
+msgctxt "help:galatea.cms.menu,hidden_xs:"
+msgid "Hidden Extra small devices"
+msgstr "Oculto en dispositivos muy pequeños"
+
+msgctxt "model:galatea.cms.article-galatea.website,string:"
+msgid "Galatea Cms Article - Galatea Website"
+msgstr "Artículo Galatea CMS - Sitio web"
+
+msgctxt "model:galatea.cms.article.block,string:"
+msgid "Galatea Cms Article Block"
+msgstr "Bloque de artículo del CMS"
+
+msgctxt "model:galatea.cms.block,string:"
+msgid "Galatea Cms Block"
+msgstr "Bloque del CMS"
+
+msgctxt "model:galatea.cms.carousel,string:"
+msgid "Galatea Cms Carousel"
+msgstr "Carrusel del CMS"
+
+msgctxt "model:galatea.cms.carousel.item,string:"
+msgid "Galatea Cms Carousel Item"
+msgstr "Elemento del carrusel del CMS"
+
+msgctxt "model:galatea.cms.menu,string:"
+msgid "Galatea Cms Menu"
+msgstr "Menú CMS"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Bottom"
+msgstr "Parte inferior"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Left"
+msgstr "Izquierda"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "None"
+msgstr "Ninguno"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Right"
+msgstr "Derecha"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Top"
+msgstr "Parte superior"
+
+msgctxt "selection:galatea.cms.block,markup:"
+msgid "ReStructuredText"
+msgstr "ReStructuredText"
+
+msgctxt "selection:galatea.cms.block,markup:"
+msgid "WikiMedia"
+msgstr "WikiMedia"
+
+msgctxt "view:galatea.cms.block:"
+msgid "CMS"
+msgstr "CMS"
+
+msgctxt "view:galatea.cms.block:"
+msgid "Cover Images"
+msgstr "Imágenes de portada"
+
+msgctxt "view:galatea.cms.menu:"
+msgid "Options"
+msgstr "Opciones"
+
+msgctxt "view:galatea.cms.menu:"
+msgid "Responsive"
+msgstr "Adaptable"
