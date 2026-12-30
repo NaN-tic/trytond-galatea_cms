@@ -732,3 +732,191 @@ msgstr "Menú"
 msgctxt "view:galatea.cms.menu:"
 msgid "Menus"
 msgstr "Menús"
+
+msgctxt "field:galatea.cms.article,show_title:"
+msgid "Show Title"
+msgstr "Mostra el títol"
+
+msgctxt "field:galatea.cms.block,attachment_resource:"
+msgid "Attachment Resource"
+msgstr "Recurs de l’adjunt"
+
+msgctxt "field:galatea.cms.block,cover_image1:"
+msgid "Cover Image 1"
+msgstr "Imatge de portada 1"
+
+msgctxt "field:galatea.cms.block,cover_image2:"
+msgid "Cover Image 2"
+msgstr "Imatge de portada 2"
+
+msgctxt "field:galatea.cms.block,cover_image3:"
+msgid "Cover Image 3"
+msgstr "Imatge de portada 3"
+
+msgctxt "field:galatea.cms.block,cover_image4:"
+msgid "Cover Image 4"
+msgstr "Imatge de portada 4"
+
+msgctxt "field:galatea.cms.block,cover_image5:"
+msgid "Cover Image 5"
+msgstr "Imatge de portada 5"
+
+msgctxt "field:galatea.cms.block,cover_image_align:"
+msgid "Cover Image Align"
+msgstr "Alineació de la imatge de portada"
+
+msgctxt "field:galatea.cms.block,css:"
+msgid "CSS"
+msgstr "CSS"
+
+msgctxt "field:galatea.cms.block,markup:"
+msgid "Markup"
+msgstr "Marge"
+
+msgctxt "field:galatea.cms.block,paragraph1:"
+msgid "Paragraph 1"
+msgstr "Paràgraf 1"
+
+msgctxt "field:galatea.cms.block,paragraph2:"
+msgid "Paragraph 2"
+msgstr "Paràgraf 2"
+
+msgctxt "field:galatea.cms.block,paragraph3:"
+msgid "Paragraph 3"
+msgstr "Paràgraf 3"
+
+msgctxt "field:galatea.cms.block,paragraph4:"
+msgid "Paragraph 4"
+msgstr "Paràgraf 4"
+
+msgctxt "field:galatea.cms.block,paragraph5:"
+msgid "Paragraph 5"
+msgstr "Paràgraf 5"
+
+msgctxt "field:galatea.cms.block,show_title:"
+msgid "Show Title"
+msgstr "Mostra el títol"
+
+msgctxt "field:galatea.cms.block,title:"
+msgid "Title"
+msgstr "Títol"
+
+msgctxt "field:galatea.cms.block,title_headings:"
+msgid "Title Headings"
+msgstr "Encapçalaments del títol"
+
+msgctxt "field:galatea.cms.block,total_cover_images:"
+msgid "Total Cover Images"
+msgstr "Total d'imatges de portada"
+
+msgctxt "field:galatea.cms.menu,description:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "field:galatea.cms.menu,hidden_lg:"
+msgid "Hidden LG"
+msgstr "Ocult en pantalles grans (LG)"
+
+msgctxt "field:galatea.cms.menu,hidden_md:"
+msgid "Hidden MD"
+msgstr "Ocult en pantalles mitjanes (MD)"
+
+msgctxt "field:galatea.cms.menu,hidden_sm:"
+msgid "Hidden SM"
+msgstr "Ocult en pantalles petites (SM)"
+
+msgctxt "field:galatea.cms.menu,hidden_xs:"
+msgid "Hidden XS"
+msgstr "Ocult en pantalles molt petites (XS)"
+
+msgctxt "field:galatea.cms.menu,image:"
+msgid "Image"
+msgstr "Imatge"
+
+msgctxt "help:galatea.cms.block,css:"
+msgid "Seperated styles by a space"
+msgstr "Estils separats per un espai"
+
+msgctxt "help:galatea.cms.menu,hidden_lg:"
+msgid "Hidden Large devices"
+msgstr "Ocult en dispositius grans"
+
+msgctxt "help:galatea.cms.menu,hidden_md:"
+msgid "Hidden Medium devices"
+msgstr "Ocult en dispositius mitjans"
+
+msgctxt "help:galatea.cms.menu,hidden_sm:"
+msgid "Hidden Small devices"
+msgstr "Ocult en dispositius petits"
+
+msgctxt "help:galatea.cms.menu,hidden_xs:"
+msgid "Hidden Extra small devices"
+msgstr "Ocult en dispositius molt petits"
+
+msgctxt "model:galatea.cms.article-galatea.website,string:"
+msgid "Galatea Cms Article - Galatea Website"
+msgstr "Article Galatea CMS - Lloc web"
+
+msgctxt "model:galatea.cms.article.block,string:"
+msgid "Galatea Cms Article Block"
+msgstr "Bloc d’article del CMS"
+
+msgctxt "model:galatea.cms.block,string:"
+msgid "Galatea Cms Block"
+msgstr "Bloc del CMS"
+
+msgctxt "model:galatea.cms.carousel,string:"
+msgid "Galatea Cms Carousel"
+msgstr "Carrusel del CMS"
+
+msgctxt "model:galatea.cms.carousel.item,string:"
+msgid "Galatea Cms Carousel Item"
+msgstr "Element del carrusel del CMS"
+
+msgctxt "model:galatea.cms.menu,string:"
+msgid "Galatea Cms Menu"
+msgstr "Menú CMS"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Bottom"
+msgstr "Part inferior"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Left"
+msgstr "Esquerra"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "None"
+msgstr "Cap"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Right"
+msgstr "Dreta"
+
+msgctxt "selection:galatea.cms.block,cover_image_align:"
+msgid "Top"
+msgstr "Part superior"
+
+msgctxt "selection:galatea.cms.block,markup:"
+msgid "ReStructuredText"
+msgstr "ReStructuredText"
+
+msgctxt "selection:galatea.cms.block,markup:"
+msgid "WikiMedia"
+msgstr "WikiMedia"
+
+msgctxt "view:galatea.cms.block:"
+msgid "CMS"
+msgstr "CMS"
+
+msgctxt "view:galatea.cms.block:"
+msgid "Cover Images"
+msgstr "Imatges de portada"
+
+msgctxt "view:galatea.cms.menu:"
+msgid "Options"
+msgstr "Opcions"
+
+msgctxt "view:galatea.cms.menu:"
+msgid "Responsive"
+msgstr "Adaptable"
